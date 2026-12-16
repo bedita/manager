@@ -20,6 +20,10 @@ on:
       - 'phpstan.neon.dist'
       - 'psalm.xml'
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   cs:
     uses: bedita/github-workflows/.github/workflows/php-cs.yml@v2
