@@ -41,15 +41,17 @@ jobs:
       php_versions: '["8.6"]'
 
   unit-5:
-    uses: bedita/github-workflows/.github/workflows/php-unit.yml@v2
+    uses: didoda/github-workflows/.github/workflows/php-unit.yml@fix/2.x/php-unit-workflow
     with:
       php_versions: '["8.4","8.5"]'
       bedita_version: '5'
       coverage_min_percentage: 98
+      install_gettext: false
 
   unit-6:
-    uses: bedita/github-workflows/.github/workflows/php-unit.yml@v2
+    uses: didoda/github-workflows/.github/workflows/php-unit.yml@fix/2.x/php-unit-workflow
     with:
       php_versions: '["8.5","8.6"]'
       bedita_version: '6'
       coverage_min_percentage: 98
+      install_gettext: false
